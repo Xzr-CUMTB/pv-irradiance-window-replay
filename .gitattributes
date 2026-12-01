@@ -1,0 +1,4 @@
+* text=auto eol=lf
+P07/A_radiation/models/** -text whitespace=cr-at-eol,blank-at-eof,space-before-tab
+*.pt binary
+*.npz binary

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/outputs/
+/P06/raw/
+/P06/radiation/*
+!/P06/radiation/prepare.py
+/P07/A_radiation/raw/
+/P07/A_radiation/models/manifest.json
