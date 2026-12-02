@@ -1,0 +1,6 @@
+metric,numerator,denominator,percent
+conditional_recovery,38,45,84.44444444444444
+initial_availability,120,165,72.72727272727273
+flexible_availability,158,165,95.75757575757575
+availability_gain,38,165,23.03030303030303
+below_threshold_availability,20,258,7.751937984496124

@@ -1,0 +1,25 @@
+site,side,outcome,count
+Xianghe,rule,Captured,1196
+Xianghe,model,Captured,1102
+Xianghe,rule,False start,235
+Xianghe,model,False start,104
+Xianghe,rule,No start,2808
+Xianghe,model,No start,3033
+Tateno,rule,Captured,595
+Tateno,model,Captured,541
+Tateno,rule,False start,222
+Tateno,model,False start,93
+Tateno,rule,No start,1726
+Tateno,model,No start,1909
+Desert_Rock,rule,Captured,219
+Desert_Rock,model,Captured,218
+Desert_Rock,rule,False start,15
+Desert_Rock,model,False start,8
+Desert_Rock,rule,No start,152
+Desert_Rock,model,No start,160
+Penn_State,rule,Captured,65
+Penn_State,model,Captured,50
+Penn_State,rule,False start,25
+Penn_State,model,False start,15
+Penn_State,rule,No start,284
+Penn_State,model,No start,309

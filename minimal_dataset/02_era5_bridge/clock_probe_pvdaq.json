@@ -1,0 +1,30 @@
+{
+  "scope": "metadata cross-check of 2021-07-08, already within registered CSV coverage; no new samples",
+  "checks": [
+    {
+      "request": "https://oedi-data-lake.s3.amazonaws.com/?list-type=2&prefix=pvdaq%2Fparquet%2Fpvdata%2Fsystem_id%3D4%2Fyear%3D2021%2Fmonth%3D7%2Fday%3D8%2F&max-keys=4",
+      "status": "counterpart_obtained",
+      "http": 200,
+      "bytes": 609,
+      "object_url": "https://oedi-data-lake.s3.amazonaws.com/pvdaq/parquet/pvdata/system_id=4/year=2021/month=7/day=8/system_4__date_2021_07_08.snappy.000.parquet",
+      "object_http": 200,
+      "sha256": "2f55a13687eb822dfb8d87ac521538a121b77e45a8221b86e30be9357481e2b9"
+    }
+  ],
+  "status": "downloaded_and_parsed",
+  "sha256": "2f55a13687eb822dfb8d87ac521538a121b77e45a8221b86e30be9357481e2b9",
+  "bytes": 258714,
+  "rows": 21600,
+  "fields": [
+    "measured_on",
+    "utc_measured_on",
+    "metric_id",
+    "value"
+  ],
+  "contains_utc_field": true,
+  "provider_utc_offset_counts_hours": {
+    "7.0": 21600
+  },
+  "channel_313_matches": 1440,
+  "channel_313_absolute_max_difference_Wm2": 2.2737367544323206e-13
+}

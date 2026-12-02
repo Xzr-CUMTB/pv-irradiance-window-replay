@@ -1,0 +1,76 @@
+check,observed,reference,absolute_tolerance,result
+Manuscript figure captions,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]","[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",0.0,PASS
+Manuscript Table 3 Xianghe lightgbm Brier at reported precision,0.03559,0.03559,0.0,PASS
+Manuscript Table 3 Xianghe logistic Brier at reported precision,0.04427,0.04427,0.0,PASS
+Manuscript Table 3 Xianghe flat_gru Brier at reported precision,0.04509,0.04509,0.0,PASS
+Manuscript Table 3 Xianghe survival_gru Brier at reported precision,0.04714,0.04714,0.0,PASS
+Manuscript Table 3 Xianghe frozen_p06_hierarchical_15min_scope Brier at reported precision,0.04015,0.04015,0.0,PASS
+Manuscript Table 3 Tateno lightgbm Brier at reported precision,0.04592,0.04592,0.0,PASS
+Manuscript Table 3 Tateno logistic Brier at reported precision,0.05372,0.05372,0.0,PASS
+Manuscript Table 3 Tateno flat_gru Brier at reported precision,0.06398,0.06398,0.0,PASS
+Manuscript Table 3 Tateno survival_gru Brier at reported precision,0.06856,0.06856,0.0,PASS
+Manuscript Table 3 Tateno frozen_p06_hierarchical_15min_scope Brier at reported precision,0.05252,0.05252,0.0,PASS
+Manuscript Table 3 Desert Rock lightgbm Brier at reported precision,0.03730,0.03730,0.0,PASS
+Manuscript Table 3 Desert Rock logistic Brier at reported precision,0.04973,0.04973,0.0,PASS
+Manuscript Table 3 Desert Rock flat_gru Brier at reported precision,0.04631,0.04631,0.0,PASS
+Manuscript Table 3 Desert Rock survival_gru Brier at reported precision,0.04866,0.04866,0.0,PASS
+Manuscript Table 3 Desert Rock frozen_p06_hierarchical_15min_scope Brier at reported precision,0.04060,0.04060,0.0,PASS
+Manuscript Table 3 Penn State lightgbm Brier at reported precision,0.04975,0.04975,0.0,PASS
+Manuscript Table 3 Penn State logistic Brier at reported precision,0.06094,0.06094,0.0,PASS
+Manuscript Table 3 Penn State flat_gru Brier at reported precision,0.06082,0.06082,0.0,PASS
+Manuscript Table 3 Penn State survival_gru Brier at reported precision,0.06446,0.06446,0.0,PASS
+Manuscript Table 3 Penn State frozen_p06_hierarchical_15min_scope Brier at reported precision,0.05548,0.05548,0.0,PASS
+Manuscript Table 1 Xianghe: evaluation scored forecast candidates,131780,131780,0.0,PASS
+Manuscript Table 1 Tateno scored forecast candidates,78833,78833,0.0,PASS
+Manuscript Table 1 Desert Rock scored forecast candidates,12017,12017,0.0,PASS
+Manuscript Table 1 Penn State scored forecast candidates,11636,11636,0.0,PASS
+Full archived LightGBM candidate count,241987,241987,0.0,PASS
+Scored LightGBM candidate count,234266,234266,0.0,PASS
+Ablation common scored candidate count,234266,234266,0.0,PASS
+LightGBM and A3 matched candidate IDs,234266,234266,0.0,PASS
+A0 archived squared-error max residual,0.0,0,1e-12,PASS
+A1 archived squared-error max residual,0.0,0,1e-12,PASS
+A2 archived squared-error max residual,0.0,0,1e-12,PASS
+A3 archived squared-error max residual,0.0,0,1e-12,PASS
+Manuscript Table 4 Xianghe Recent minimum false starts,235,235,0.0,PASS
+Manuscript Table 4 Xianghe Recent minimum attempts,1431,1431,0.0,PASS
+Manuscript Table 4 Xianghe Recent minimum captured,1196,1196,0.0,PASS
+Manuscript Table 4 Xianghe Recent minimum feasible,1443,1443,0.0,PASS
+Manuscript Table 4 Xianghe LightGBM false starts,104,104,0.0,PASS
+Manuscript Table 4 Xianghe LightGBM attempts,1206,1206,0.0,PASS
+Manuscript Table 4 Xianghe LightGBM captured,1102,1102,0.0,PASS
+Manuscript Table 4 Xianghe LightGBM feasible,1443,1443,0.0,PASS
+Manuscript Table 4 Tateno Recent minimum false starts,222,222,0.0,PASS
+Manuscript Table 4 Tateno Recent minimum attempts,817,817,0.0,PASS
+Manuscript Table 4 Tateno Recent minimum captured,595,595,0.0,PASS
+Manuscript Table 4 Tateno Recent minimum feasible,785,785,0.0,PASS
+Manuscript Table 4 Tateno LightGBM false starts,93,93,0.0,PASS
+Manuscript Table 4 Tateno LightGBM attempts,634,634,0.0,PASS
+Manuscript Table 4 Tateno LightGBM captured,541,541,0.0,PASS
+Manuscript Table 4 Tateno LightGBM feasible,785,785,0.0,PASS
+Manuscript Table 4 Desert Rock Recent minimum false starts,15,15,0.0,PASS
+Manuscript Table 4 Desert Rock Recent minimum attempts,234,234,0.0,PASS
+Manuscript Table 4 Desert Rock Recent minimum captured,219,219,0.0,PASS
+Manuscript Table 4 Desert Rock Recent minimum feasible,251,251,0.0,PASS
+Manuscript Table 4 Desert Rock LightGBM false starts,8,8,0.0,PASS
+Manuscript Table 4 Desert Rock LightGBM attempts,226,226,0.0,PASS
+Manuscript Table 4 Desert Rock LightGBM captured,218,218,0.0,PASS
+Manuscript Table 4 Desert Rock LightGBM feasible,251,251,0.0,PASS
+Manuscript Table 4 Penn State Recent minimum false starts,25,25,0.0,PASS
+Manuscript Table 4 Penn State Recent minimum attempts,90,90,0.0,PASS
+Manuscript Table 4 Penn State Recent minimum captured,65,65,0.0,PASS
+Manuscript Table 4 Penn State Recent minimum feasible,96,96,0.0,PASS
+Manuscript Table 4 Penn State LightGBM false starts,15,15,0.0,PASS
+Manuscript Table 4 Penn State LightGBM attempts,65,65,0.0,PASS
+Manuscript Table 4 Penn State LightGBM captured,50,50,0.0,PASS
+Manuscript Table 4 Penn State LightGBM feasible,96,96,0.0,PASS
+Zero-delay native LightGBM jobs,7542,7542,0.0,PASS
+"Shared delay cohort across 0, 2 and 5 minutes",7510,7510,0.0,PASS
+Delay 0 matches the common job IDs,0,0,0.0,PASS
+Delay 2 matches the common job IDs,0,0,0.0,PASS
+Delay 5 matches the common job IDs,0,0,0.0,PASS
+Coverage rows matching the archived delay-job records,22530,22530,0.0,PASS
+Release-history count mismatch,0,0,0.0,PASS
+Manuscript Figure 16 released history stratum 60,7477,7477,0.0,PASS
+Manuscript Figure 16 released history stratum 54-59,29,29,0.0,PASS
+Manuscript Figure 16 released history stratum 0-53,4,4,0.0,PASS

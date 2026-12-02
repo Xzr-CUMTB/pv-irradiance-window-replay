@@ -1,0 +1,6 @@
+site,support_id,signal,signal_type,role,source_role,source_file,local_timezone,first_utc,last_utc,years,main_panel,day_blocks
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,Measured POA,external_measured_poa_bridge_p07,external_measured_poa_bridge_p07,outputs/P07/A/new_minutes.parquet,America/Denver,2021-01-09 15:00:00+00:00,2021-10-20 22:00:00+00:00,2021,True,37
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,Transposed POA,historical_evaluation,mechanism_evaluation,P06/radiation/xianghe_minute.parquet,Asia/Shanghai,2013-03-28 07:00:00+00:00,2014-12-31 07:00:00+00:00,"2013,2014",True,576
+Tateno,BSRN_TATENO_016,scenario_poa_30,Transposed POA,historical_external_mechanism,external_mechanism,P06/radiation/external_minute.parquet,Asia/Tokyo,2014-01-01 00:00:00+00:00,2014-12-31 23:00:00+00:00,2014,True,366
+Desert Rock,NOAA_SURFRAD_DRA,ghi,Measured GHI,external_mechanism_p07,external_mechanism_p07,outputs/P07/A/new_minutes.parquet,America/Los_Angeles,2022-01-08 15:00:00+00:00,2022-10-21 23:00:00+00:00,2022,True,59
+Penn State,NOAA_SURFRAD_PSU,ghi,Measured GHI,external_mechanism_p07,external_mechanism_p07,outputs/P07/A/new_minutes.parquet,America/New_York,2022-01-08 13:00:00+00:00,2022-10-21 21:00:00+00:00,2022,True,56

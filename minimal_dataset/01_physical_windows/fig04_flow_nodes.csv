@@ -1,0 +1,7 @@
+node_id,stage,label,hours
+screen,Hourly screening,Hourly mean ≥ 600 W m⁻²,165
+initial,Scheduled start,Immediate window,120
+fail,Scheduled start,Initial window unavailable,45
+retain,Flexible start,Immediate window,120
+recover,Flexible start,Shifted window,38
+none,Flexible start,No qualifying window,7

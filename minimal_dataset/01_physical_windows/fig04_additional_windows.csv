@@ -1,0 +1,4 @@
+window_class,hours,denominator_hours
+Immediate window,5,258
+No qualifying window,238,258
+Shifted window,15,258

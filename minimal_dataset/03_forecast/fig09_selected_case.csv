@@ -1,0 +1,2 @@
+site,role,issue,decision_utc,wait_min,valid_history_minutes,cohort_waited_success,cohort_wait_median,run_minutes_after_start,signal,success
+Desert_Rock,external_new,2022-10-08 17:00:00+00:00,2022-10-08 17:13:00+00:00,13,60,47,13.0,60,measured GHI,True

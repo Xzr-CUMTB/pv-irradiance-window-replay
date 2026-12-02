@@ -1,0 +1,26 @@
+{
+  "latitude": 39.7406,
+  "longitude": -105.1774,
+  "tilt": 40.0,
+  "azimuth": 180.0,
+  "climate": "Bsk",
+  "era5_grid_latitude": 39.75,
+  "era5_grid_longitude": -105.25,
+  "era5_grid_distance_km": 6.294482256907848,
+  "era5_elevation_m": 1788.0,
+  "signal": "poa_irradiance__313",
+  "units": "W/m²",
+  "interval": "1 min",
+  "proxy": "Open-Meteo ERA5 nearest-grid hourly GHI, DNI, DHI; isotropic transposition, albedo 0.2",
+  "product_clock": "UTC mean for previous hour, endpoint shifted back 1 h; apparent solar geometry at midpoint",
+  "primary_clock": "archive_label_as_minute_start",
+  "verified_case_utc": "2021-07-08 19:00:00+00:00",
+  "selected_case": "First proxy-pass / scheduled-fail hour on the frozen provider-UTC verified day",
+  "verified_utc_dates_P07": [
+    "2021-07-08"
+  ],
+  "additional_verified_in_Fig02": [
+    "2021-04-10",
+    "2021-04-11"
+  ]
+}

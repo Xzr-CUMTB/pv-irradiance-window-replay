@@ -1,0 +1,6 @@
+source,target,hours
+screen,initial,120
+screen,fail,45
+initial,retain,120
+fail,recover,38
+fail,none,7

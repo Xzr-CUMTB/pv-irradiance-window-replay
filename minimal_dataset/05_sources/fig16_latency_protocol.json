@@ -1,0 +1,25 @@
+{
+  "lags": [
+    0,
+    2,
+    5
+  ],
+  "arrival": "Minute starts at s and is visible at s+1+lag. The history at t ends at t-1-lag.",
+  "cohort": "Intersection of complete hourly task IDs at all three delays within each station. Future labels and opportunity fixed.",
+  "kappa": 0.8,
+  "task_duration": 15,
+  "irradiance_threshold": 600,
+  "max_wait": 30,
+  "endpoint_min": 60,
+  "missing": "Natural valid minutes in [0,1500] W/m2. Release coverage classes: complete 60; eligible partial 54-59; insufficient 0-53. Panel b uses lag zero, pooled sites; report site strata as data.",
+  "stratification": "Release history count at issue, before the first action. Re-evaluate availability each minute.",
+  "wait": "Any wait = terminal wait_min>0; no-start jobs expire at +30. Mean and median are over all common jobs, successful starts reported separately.",
+  "bootstrap": "Within-site paired local days, 2000 draws, seed 8160+site index, model minus delay zero; retain finite ratios.",
+  "frozen_replays": [
+    "outputs/P07/A/online_ledger.csv",
+    "outputs/P07/A/lag_2/online_ledger.csv",
+    "outputs/P07/A/lag_5/online_ledger.csv"
+  ],
+  "model": "P07/A_radiation/models/lightgbm_duration.txt",
+  "sha256": "d4722d17cf8ef4df5e80961e6bcc22ff8e44732d8ed98e6aaa129b30f41f2fcf"
+}

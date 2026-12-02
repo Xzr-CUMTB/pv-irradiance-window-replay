@@ -1,0 +1,4 @@
+state,start_min,end_min,task_id
+wait,0,13,Desert_Rock@20221008T1700Z
+start_candidate,13,13,Desert_Rock@20221008T1700Z
+observed_window,13,28,Desert_Rock@20221008T1700Z

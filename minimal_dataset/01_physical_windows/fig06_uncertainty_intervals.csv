@@ -1,0 +1,6 @@
+site,day_blocks,seed,draws,valid_draws,statistic,lower,upper
+PVDAQ System 4,37,67001,2000,2000,conditional recovery (%),72.33747044917257,93.87755102040816
+Xianghe,576,67002,2000,2000,conditional recovery (%),86.8509834274267,93.52292020373514
+Tateno,366,67003,2000,2000,conditional recovery (%),75.7024330826383,84.50704225352112
+Desert Rock,59,67004,2000,2000,conditional recovery (%),86.36207970112079,98.11408106219426
+Penn State,56,67005,2000,2000,conditional recovery (%),69.44444444444444,100.0

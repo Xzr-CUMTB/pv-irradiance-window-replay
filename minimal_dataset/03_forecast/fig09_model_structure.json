@@ -1,0 +1,37 @@
+{
+  "features": 134,
+  "flattening": "60 interleaved (GHI / 1000, mask) pairs then 14 context values",
+  "feature_names": [
+    "local_time_sin",
+    "local_time_cos",
+    "solar_elevation_sine_proxy",
+    "declination_sin",
+    "declination_cos",
+    "ghi_last",
+    "ghi_mean_15",
+    "ghi_min_15",
+    "ghi_sd_15",
+    "ghi_mean_30",
+    "ghi_mean_60",
+    "ghi_sd_60",
+    "valid_share_60",
+    "last_valid"
+  ],
+  "class_lower_min": [
+    0,
+    5,
+    10,
+    15,
+    30,
+    60
+  ],
+  "tree_count": 870,
+  "class_count": 6,
+  "iterations": 145,
+  "duration_temperature": 1.0,
+  "kappa": 0.8,
+  "max_wait_min": 30,
+  "last_finish_min": 60,
+  "missing_rule": "At least 54 valid history minutes; unavailable history suppresses this candidate. At expiry verify if any permitted history was invalid, otherwise unavailable.",
+  "joint": "Separate binary booster for two 15-min windows with 15-min gap; excluded from single-window tails."
+}

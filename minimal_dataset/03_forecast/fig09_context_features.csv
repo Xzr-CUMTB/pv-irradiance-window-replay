@@ -1,0 +1,15 @@
+feature,value,input_index
+local_time_sin,0.45009845,120
+local_time_cos,-0.89297897,121
+solar_elevation_sine_proxy,0.5595332,122
+declination_sin,-0.11808612,123
+declination_cos,0.99300337,124
+ghi_last,0.603,125
+ghi_mean_15,0.58500665,126
+ghi_min_15,0.5677,127
+ghi_sd_15,0.010831027,128
+ghi_mean_30,0.56562334,129
+ghi_mean_60,0.52356505,130
+ghi_sd_60,0.04856103,131
+valid_share_60,1.0,132
+last_valid,1.0,133

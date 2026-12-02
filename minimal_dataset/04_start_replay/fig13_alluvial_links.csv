@@ -1,0 +1,36 @@
+site,rule_outcome,model_outcome,count,common_jobs
+Xianghe,Captured,Captured,1079,4239
+Xianghe,Captured,False start,18,4239
+Xianghe,Captured,No start,99,4239
+Xianghe,False start,Captured,6,4239
+Xianghe,False start,False start,64,4239
+Xianghe,False start,No start,165,4239
+Xianghe,No start,Captured,17,4239
+Xianghe,No start,False start,22,4239
+Xianghe,No start,No start,2769,4239
+Tateno,Captured,Captured,528,2543
+Tateno,Captured,False start,10,2543
+Tateno,Captured,No start,57,2543
+Tateno,False start,Captured,9,2543
+Tateno,False start,False start,64,2543
+Tateno,False start,No start,149,2543
+Tateno,No start,Captured,4,2543
+Tateno,No start,False start,19,2543
+Tateno,No start,No start,1703,2543
+Desert_Rock,Captured,Captured,207,386
+Desert_Rock,Captured,False start,2,386
+Desert_Rock,Captured,No start,10,386
+Desert_Rock,False start,Captured,1,386
+Desert_Rock,False start,False start,5,386
+Desert_Rock,False start,No start,9,386
+Desert_Rock,No start,Captured,10,386
+Desert_Rock,No start,False start,1,386
+Desert_Rock,No start,No start,141,386
+Penn_State,Captured,Captured,49,374
+Penn_State,Captured,False start,1,374
+Penn_State,Captured,No start,15,374
+Penn_State,False start,False start,12,374
+Penn_State,False start,No start,13,374
+Penn_State,No start,Captured,1,374
+Penn_State,No start,False start,2,374
+Penn_State,No start,No start,281,374

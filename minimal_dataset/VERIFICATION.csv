@@ -1,0 +1,179 @@
+check,computed,reference,absolute_tolerance,result
+Case a observed minutes,60,60,0.0,PASS
+Case a mean W/m2,674.1328833333333,674.1328833333333,1e-10,PASS
+Case a first feasible start,0,0,0.0,PASS
+Case b observed minutes,60,60,0.0,PASS
+Case b mean W/m2,674.4619966666667,674.4619966666667,1e-10,PASS
+Case b first feasible start,12,12,0.0,PASS
+"PVDAQ System 4 hours (complete, above mean threshold, initially unavailable, recovered, additional)","(423, 165, 45, 38, 20)","(423, 165, 45, 38, 20)",0.0,PASS
+PVDAQ System 4 95% recovery lower limit,72.33747044917257,72.33747044917257,1e-10,PASS
+PVDAQ System 4 95% recovery upper limit,93.87755102040816,93.87755102040816,1e-10,PASS
+PVDAQ median earliest wait,13.5,13.5,0.0,PASS
+"PVDAQ recovered by 15, 30, and 45 minutes","(22, 34, 38)","(22, 34, 38)",0.0,PASS
+"Xianghe hours (complete, above mean threshold, initially unavailable, recovered, additional)","(5747, 1429, 307, 277, 181)","(5747, 1429, 307, 277, 181)",0.0,PASS
+Xianghe 95% recovery lower limit,86.8509834274267,86.8509834274267,1e-10,PASS
+Xianghe 95% recovery upper limit,93.52292020373514,93.52292020373514,1e-10,PASS
+"Tateno hours (complete, above mean threshold, initially unavailable, recovered, additional)","(4071, 1217, 374, 300, 114)","(4071, 1217, 374, 300, 114)",0.0,PASS
+Tateno 95% recovery lower limit,75.7024330826383,75.7024330826383,1e-10,PASS
+Tateno 95% recovery upper limit,84.50704225352112,84.50704225352112,1e-10,PASS
+"Desert Rock hours (complete, above mean threshold, initially unavailable, recovered, additional)","(636, 257, 53, 49, 25)","(636, 257, 53, 49, 25)",0.0,PASS
+Desert Rock 95% recovery lower limit,86.36207970112079,86.36207970112079,1e-10,PASS
+Desert Rock 95% recovery upper limit,98.11408106219426,98.11408106219426,1e-10,PASS
+"Penn State hours (complete, above mean threshold, initially unavailable, recovered, additional)","(597, 105, 38, 32, 20)","(597, 105, 38, 32, 20)",0.0,PASS
+Penn State 95% recovery lower limit,69.44444444444444,69.44444444444444,1e-10,PASS
+Penn State 95% recovery upper limit,100.0,100.0,1e-10,PASS
+archive_label_as_minute_start paired hours,423,423,0.0,PASS
+archive_label_as_minute_start MAE W/m2,205.83648738171496,205.84,0.005,PASS
+fixed_mst_sensitivity paired hours,437,437,0.0,PASS
+fixed_mst_sensitivity MAE W/m2,122.5921724477622,122.59,0.005,PASS
+provider_utc_verified_day paired hours,14,14,0.0,PASS
+provider_utc_verified_day MAE W/m2,108.37133633935272,108.37,0.005,PASS
+Fixed-MST common UTC hours,423,423,0.0,PASS
+Fixed-MST common-hour MAE W/m2,125.43514222195888,125.44,0.005,PASS
+Desert_Rock 5 min scored forecast n,12017,12017,0.0,PASS
+Desert_Rock 5 min LightGBM Brier,0.02309490712196478,0.02309490712196478,1e-12,PASS
+Desert_Rock 10 min scored forecast n,12017,12017,0.0,PASS
+Desert_Rock 10 min LightGBM Brier,0.030922544915405276,0.030922544915405276,1e-12,PASS
+Desert_Rock 15 min scored forecast n,12017,12017,0.0,PASS
+Desert_Rock 15 min LightGBM Brier,0.03729976276566551,0.03729976276566551,1e-12,PASS
+Desert_Rock 30 min scored forecast n,12017,12017,0.0,PASS
+Desert_Rock 30 min LightGBM Brier,0.05482086894361571,0.05482086894361571,1e-12,PASS
+Desert_Rock 60 min scored forecast n,12017,12017,0.0,PASS
+Desert_Rock 60 min LightGBM Brier,0.08524655186420094,0.08524655186420094,1e-12,PASS
+Penn_State 5 min scored forecast n,11636,11636,0.0,PASS
+Penn_State 5 min LightGBM Brier,0.04158405159453478,0.04158405159453478,1e-12,PASS
+Penn_State 10 min scored forecast n,11636,11636,0.0,PASS
+Penn_State 10 min LightGBM Brier,0.04806729466167357,0.04806729466167357,1e-12,PASS
+Penn_State 15 min scored forecast n,11636,11636,0.0,PASS
+Penn_State 15 min LightGBM Brier,0.04974927264091759,0.04974927264091759,1e-12,PASS
+Penn_State 30 min scored forecast n,11636,11636,0.0,PASS
+Penn_State 30 min LightGBM Brier,0.047017555769487414,0.047017555769487414,1e-12,PASS
+Penn_State 60 min scored forecast n,11636,11636,0.0,PASS
+Penn_State 60 min LightGBM Brier,0.035550119213277005,0.035550119213277005,1e-12,PASS
+Tateno 5 min scored forecast n,78833,78833,0.0,PASS
+Tateno 5 min LightGBM Brier,0.043412613610733765,0.043412613610733765,1e-12,PASS
+Tateno 10 min scored forecast n,78833,78833,0.0,PASS
+Tateno 10 min LightGBM Brier,0.045964182792497886,0.045964182792497886,1e-12,PASS
+Tateno 15 min scored forecast n,78833,78833,0.0,PASS
+Tateno 15 min LightGBM Brier,0.04592278174849519,0.04592278174849519,1e-12,PASS
+Tateno 30 min scored forecast n,78833,78833,0.0,PASS
+Tateno 30 min LightGBM Brier,0.04602933805455375,0.04602933805455375,1e-12,PASS
+Tateno 60 min scored forecast n,78833,78833,0.0,PASS
+Tateno 60 min LightGBM Brier,0.04543497028535375,0.04543497028535375,1e-12,PASS
+Xianghe 5 min scored forecast n,131780,131780,0.0,PASS
+Xianghe 5 min LightGBM Brier,0.02801963445287343,0.02801963445287343,1e-12,PASS
+Xianghe 10 min scored forecast n,131780,131780,0.0,PASS
+Xianghe 10 min LightGBM Brier,0.033476687667212804,0.033476687667212804,1e-12,PASS
+Xianghe 15 min scored forecast n,131780,131780,0.0,PASS
+Xianghe 15 min LightGBM Brier,0.035591416980300716,0.035591416980300716,1e-12,PASS
+Xianghe 30 min scored forecast n,131780,131780,0.0,PASS
+Xianghe 30 min LightGBM Brier,0.037403906471845265,0.037403906471845265,1e-12,PASS
+Xianghe 60 min scored forecast n,131780,131780,0.0,PASS
+Xianghe 60 min LightGBM Brier,0.0379615234267136,0.0379615234267136,1e-12,PASS
+Xianghe A0 ablation Brier,0.054304535302507895,0.054304535302507895,1e-12,PASS
+Xianghe A1 ablation Brier,0.03659292253729589,0.03659292253729589,1e-12,PASS
+Xianghe A2 ablation Brier,0.036186432048438084,0.036186432048438084,1e-12,PASS
+Xianghe A3 ablation Brier,0.035591416980300716,0.035591416980300716,1e-12,PASS
+Tateno A0 ablation Brier,0.07818763712611515,0.07818763712611515,1e-12,PASS
+Tateno A1 ablation Brier,0.04726452241099541,0.04726452241099541,1e-12,PASS
+Tateno A2 ablation Brier,0.04736704429819243,0.04736704429819243,1e-12,PASS
+Tateno A3 ablation Brier,0.0459227817484952,0.0459227817484952,1e-12,PASS
+Desert_Rock A0 ablation Brier,0.0650150774850981,0.0650150774850981,1e-12,PASS
+Desert_Rock A1 ablation Brier,0.035933981687960935,0.035933981687960935,1e-12,PASS
+Desert_Rock A2 ablation Brier,0.03840642915322979,0.03840642915322979,1e-12,PASS
+Desert_Rock A3 ablation Brier,0.0372997627656655,0.03729976276566551,1e-12,PASS
+Penn_State A0 ablation Brier,0.07558598053396028,0.07558598053396028,1e-12,PASS
+Penn_State A1 ablation Brier,0.052745158972123236,0.052745158972123236,1e-12,PASS
+Penn_State A2 ablation Brier,0.050797164246803674,0.050797164246803674,1e-12,PASS
+Penn_State A3 ablation Brier,0.049749272640917594,0.049749272640917594,1e-12,PASS
+Native zero-delay paired policy jobs,7542,7542,0.0,PASS
+Desert_Rock rule attempts,234,234,0.0,PASS
+Desert_Rock rule false starts,15,15,0.0,PASS
+Desert_Rock rule captured,219,219,0.0,PASS
+Desert_Rock rule feasible,251,251,0.0,PASS
+Desert_Rock model attempts,226,226,0.0,PASS
+Desert_Rock model false starts,8,8,0.0,PASS
+Desert_Rock model captured,218,218,0.0,PASS
+Desert_Rock model feasible,251,251,0.0,PASS
+Penn_State rule attempts,90,90,0.0,PASS
+Penn_State rule false starts,25,25,0.0,PASS
+Penn_State rule captured,65,65,0.0,PASS
+Penn_State rule feasible,96,96,0.0,PASS
+Penn_State model attempts,65,65,0.0,PASS
+Penn_State model false starts,15,15,0.0,PASS
+Penn_State model captured,50,50,0.0,PASS
+Penn_State model feasible,96,96,0.0,PASS
+Tateno rule attempts,817,817,0.0,PASS
+Tateno rule false starts,222,222,0.0,PASS
+Tateno rule captured,595,595,0.0,PASS
+Tateno rule feasible,785,785,0.0,PASS
+Tateno model attempts,634,634,0.0,PASS
+Tateno model false starts,93,93,0.0,PASS
+Tateno model captured,541,541,0.0,PASS
+Tateno model feasible,785,785,0.0,PASS
+Xianghe rule attempts,1431,1431,0.0,PASS
+Xianghe rule false starts,235,235,0.0,PASS
+Xianghe rule captured,1196,1196,0.0,PASS
+Xianghe rule feasible,1443,1443,0.0,PASS
+Xianghe model attempts,1206,1206,0.0,PASS
+Xianghe model false starts,104,104,0.0,PASS
+Xianghe model captured,1102,1102,0.0,PASS
+Xianghe model feasible,1443,1443,0.0,PASS
+Desert Rock relative false-start rate reduction percent,44.7787610619469,44.8,0.05,PASS
+"Figure 16 common replay n, delay 0",7510,7510,0.0,PASS
+"Figure 16 common replay n, delay 2",7510,7510,0.0,PASS
+"Figure 16 common replay n, delay 5",7510,7510,0.0,PASS
+"Figure 16 Xianghe, delay 0, attempts",1204,1204,0.0,PASS
+"Figure 16 Xianghe, delay 0, feasible jobs",1439,1439,0.0,PASS
+"Figure 16 Xianghe, delay 0, capture",1100,1100,0.0,PASS
+"Figure 16 Xianghe, delay 0, false starts",104,104,0.0,PASS
+"Figure 16 Xianghe, delay 2, attempts",1201,1201,0.0,PASS
+"Figure 16 Xianghe, delay 2, feasible jobs",1439,1439,0.0,PASS
+"Figure 16 Xianghe, delay 2, capture",1086,1086,0.0,PASS
+"Figure 16 Xianghe, delay 2, false starts",115,115,0.0,PASS
+"Figure 16 Xianghe, delay 5, attempts",1208,1208,0.0,PASS
+"Figure 16 Xianghe, delay 5, feasible jobs",1439,1439,0.0,PASS
+"Figure 16 Xianghe, delay 5, capture",1081,1081,0.0,PASS
+"Figure 16 Xianghe, delay 5, false starts",127,127,0.0,PASS
+"Figure 16 Tateno, delay 0, attempts",631,631,0.0,PASS
+"Figure 16 Tateno, delay 0, feasible jobs",781,781,0.0,PASS
+"Figure 16 Tateno, delay 0, capture",538,538,0.0,PASS
+"Figure 16 Tateno, delay 0, false starts",93,93,0.0,PASS
+"Figure 16 Tateno, delay 2, attempts",634,634,0.0,PASS
+"Figure 16 Tateno, delay 2, feasible jobs",781,781,0.0,PASS
+"Figure 16 Tateno, delay 2, capture",533,533,0.0,PASS
+"Figure 16 Tateno, delay 2, false starts",101,101,0.0,PASS
+"Figure 16 Tateno, delay 5, attempts",635,635,0.0,PASS
+"Figure 16 Tateno, delay 5, feasible jobs",781,781,0.0,PASS
+"Figure 16 Tateno, delay 5, capture",525,525,0.0,PASS
+"Figure 16 Tateno, delay 5, false starts",110,110,0.0,PASS
+"Figure 16 Desert_Rock, delay 0, attempts",226,226,0.0,PASS
+"Figure 16 Desert_Rock, delay 0, feasible jobs",251,251,0.0,PASS
+"Figure 16 Desert_Rock, delay 0, capture",218,218,0.0,PASS
+"Figure 16 Desert_Rock, delay 0, false starts",8,8,0.0,PASS
+"Figure 16 Desert_Rock, delay 2, attempts",223,223,0.0,PASS
+"Figure 16 Desert_Rock, delay 2, feasible jobs",251,251,0.0,PASS
+"Figure 16 Desert_Rock, delay 2, capture",215,215,0.0,PASS
+"Figure 16 Desert_Rock, delay 2, false starts",8,8,0.0,PASS
+"Figure 16 Desert_Rock, delay 5, attempts",220,220,0.0,PASS
+"Figure 16 Desert_Rock, delay 5, feasible jobs",251,251,0.0,PASS
+"Figure 16 Desert_Rock, delay 5, capture",213,213,0.0,PASS
+"Figure 16 Desert_Rock, delay 5, false starts",7,7,0.0,PASS
+"Figure 16 Penn_State, delay 0, attempts",65,65,0.0,PASS
+"Figure 16 Penn_State, delay 0, feasible jobs",96,96,0.0,PASS
+"Figure 16 Penn_State, delay 0, capture",50,50,0.0,PASS
+"Figure 16 Penn_State, delay 0, false starts",15,15,0.0,PASS
+"Figure 16 Penn_State, delay 2, attempts",63,63,0.0,PASS
+"Figure 16 Penn_State, delay 2, feasible jobs",96,96,0.0,PASS
+"Figure 16 Penn_State, delay 2, capture",50,50,0.0,PASS
+"Figure 16 Penn_State, delay 2, false starts",13,13,0.0,PASS
+"Figure 16 Penn_State, delay 5, attempts",66,66,0.0,PASS
+"Figure 16 Penn_State, delay 5, feasible jobs",96,96,0.0,PASS
+"Figure 16 Penn_State, delay 5, capture",51,51,0.0,PASS
+"Figure 16 Penn_State, delay 5, false starts",15,15,0.0,PASS
+Zero-delay history levels 60 / 54–59 / 0–53,"(7477, 29, 4)","(7477, 29, 4)",0.0,PASS
+Desert Rock observed start-candidate minute,13,13,0.0,PASS
+Desert Rock retrospective window minimum GHI W/m2,605.5,605.5,0.0,PASS
+Desert Rock number of verified window observations,15,15,0.0,PASS
+Six duration probabilities sum to 1,1.0,1.0,1e-12,PASS
+Desert Rock 15-min candidate probability computed by tail sum,0.8866077533654967,0.8866077533654967,1e-12,PASS

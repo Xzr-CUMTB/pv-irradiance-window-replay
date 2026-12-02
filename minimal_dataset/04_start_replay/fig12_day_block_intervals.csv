@@ -1,0 +1,13 @@
+site,method,reference,metric,n,day_blocks,finite_draws,point,q025,q975
+Desert_Rock,lightgbm,history_min_persistence,capture_difference,386,56,2000,-0.0039840637450199,-0.0353006535947712,0.0274509803921568
+Desert_Rock,lightgbm,history_min_persistence,false_start_rate_difference,386,56,2000,-0.0287043340140685,-0.0555430848138342,-0.00542071197411
+Desert_Rock,lightgbm,history_min_persistence,waiting_difference_min,386,56,2000,0.694300518134715,-0.1147627914507771,1.704357207133507
+Penn_State,lightgbm,history_min_persistence,capture_difference,374,55,2000,-0.15625,-0.2828471279963817,-0.0504924242424243
+Penn_State,lightgbm,history_min_persistence,false_start_rate_difference,374,55,2000,-0.047008547008547,-0.1404453605604921,0.0545916568742653
+Penn_State,lightgbm,history_min_persistence,waiting_difference_min,374,55,2000,1.3101604278074863,0.460070390070922,2.250168918918918
+Tateno,lightgbm,history_min_persistence,capture_difference,2543,365,2000,-0.0687898089171974,-0.088891797556719,-0.0489328143343199
+Tateno,lightgbm,history_min_persistence,false_start_rate_difference,2543,365,2000,-0.1250381290325072,-0.1520744064298383,-0.0983062859710987
+Tateno,lightgbm,history_min_persistence,waiting_difference_min,2543,365,2000,1.8033818324813211,1.502927181374229,2.127552960524026
+Xianghe,lightgbm,history_min_persistence,capture_difference,4239,613,2000,-0.0651420651420651,-0.0826967182044991,-0.0483862105636299
+Xianghe,lightgbm,history_min_persistence,false_start_rate_difference,4239,613,2000,-0.0779853353776192,-0.0961642209881916,-0.0595835268914271
+Xianghe,lightgbm,history_min_persistence,waiting_difference_min,4239,613,2000,1.3189431469686246,1.1045162522723004,1.5421830346279437

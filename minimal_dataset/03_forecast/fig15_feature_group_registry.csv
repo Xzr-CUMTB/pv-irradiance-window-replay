@@ -1,0 +1,5 @@
+group,dimension,features
+A0,1,"Most recent valid GHI within the 60 completed minutes; 0 fallback on entirely invalid histories, suppressed by action eligibility"
+A1,120,60 interleaved normalized GHI and validity pairs
+A2,125,"local_time_sin, local_time_cos, solar_elevation_sine_proxy, declination_sin, declination_cos"
+A3,134,"ghi_last, ghi_mean_15, ghi_min_15, ghi_sd_15, ghi_mean_30, ghi_mean_60, ghi_sd_60, valid_share_60, last_valid"

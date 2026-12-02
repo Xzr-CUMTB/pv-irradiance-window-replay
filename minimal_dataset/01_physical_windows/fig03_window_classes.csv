@@ -1,0 +1,7 @@
+hourly_mean_eligible,window_class,hours
+False,Immediate window,5
+False,No qualifying window,238
+False,Shifted window,15
+True,Immediate window,120
+True,No qualifying window,7
+True,Shifted window,38

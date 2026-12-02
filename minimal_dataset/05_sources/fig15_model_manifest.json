@@ -1,0 +1,30 @@
+{
+  "A0": {
+    "file": "manuscript_A_figures/Fig15_sensor_information_contribution/experiments/A0_duration.txt",
+    "sha256": "b4b9906ec2f0f221a6578390f7ebc3d889d20f3e596e69492abf9bf5530f5891",
+    "features": 1,
+    "training_rows": 85225,
+    "role": "auxiliary"
+  },
+  "A1": {
+    "file": "manuscript_A_figures/Fig15_sensor_information_contribution/experiments/A1_duration.txt",
+    "sha256": "c8c64a0265763aa65fc18289196fb337fffebe7d6544b742ee0ee45f5feee5c8",
+    "features": 120,
+    "training_rows": 85225,
+    "role": "auxiliary"
+  },
+  "A2": {
+    "file": "manuscript_A_figures/Fig15_sensor_information_contribution/experiments/A2_duration.txt",
+    "sha256": "91f2e18d39bbe713004366058026b51353e5e0f50ca7784746cc038ed8bbdb8a",
+    "features": 125,
+    "training_rows": 85225,
+    "role": "auxiliary"
+  },
+  "A3": {
+    "file": "P07/A_radiation/models/lightgbm_duration.txt",
+    "sha256": "d4722d17cf8ef4df5e80961e6bcc22ff8e44732d8ed98e6aaa129b30f41f2fcf",
+    "features": 134,
+    "training_rows": 85225,
+    "role": "frozen"
+  }
+}

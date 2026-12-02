@@ -1,0 +1,5 @@
+group,temperature,threshold,calibration_rows,eligible,successes,attempts
+A0,1.0,,119167,False,0,0
+A1,1.0,0.8,119167,True,1047,1140
+A2,1.0,0.8,119167,True,1045,1145
+A3,1.0,0.8,119167,True,1038,1131

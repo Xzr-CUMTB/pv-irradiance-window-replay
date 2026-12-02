@@ -1,0 +1,54 @@
+{
+  "feature_sets": {
+    "A0": "Most recent valid GHI within the 60 completed minutes; 0 fallback on entirely invalid histories, suppressed by action eligibility",
+    "A1": "60 interleaved normalized GHI and validity pairs",
+    "A2": "A1 plus local-time sine/cosine and three solar geometry features",
+    "A3": "Frozen full model: A2 plus nine historical summaries and mask indicators"
+  },
+  "seed": 271201,
+  "n_estimators": 145,
+  "learning_rate": 0.07,
+  "num_leaves": 31,
+  "n_jobs": 7,
+  "software": "4.6.0",
+  "targets": "Six duration classes; primary outcome 15 consecutive minutes at GHI >=600",
+  "train": "Xianghe registered 2005-2009, every fifth candidate minute",
+  "calibration": "Xianghe registered 2011-2012, temperature minimizing multiclass log loss on frozen grid; 10% job-level risk target, minimum 30 attempts. Maximize successes, then minimize false starts, then minimize threshold.",
+  "evaluation_sites": [
+    "Xianghe",
+    "Tateno",
+    "Desert_Rock",
+    "Penn_State"
+  ],
+  "protocol_file": "P07/A_radiation/online_protocol.json",
+  "temperature_grid": [
+    0.65,
+    0.8,
+    1.0,
+    1.25,
+    1.55,
+    2.0
+  ],
+  "threshold_grid": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.85,
+    0.9,
+    0.925,
+    0.95,
+    0.97,
+    0.99,
+    0.995
+  ],
+  "coverage": "Shared >=54/60 historical values and full future for scores. Use original hourly Jobs replay.",
+  "contrasts": "Brier gain = A0 minus group, 2000 whole local-date draws with candidate weights, seed 8150 + station index",
+  "fit_scope": "train-only, one seed, one fit per auxiliary group; reuse frozen A3 weights",
+  "audit": "P06 factorial and P07 architecture comparisons use different methods or tasks. P07 has a single full-input LightGBM duration booster. No aligned reduced-input six-duration models located.",
+  "source_hashes": {
+    "P07/A_radiation/models/lightgbm_duration.txt": "d4722d17cf8ef4df5e80961e6bcc22ff8e44732d8ed98e6aaa129b30f41f2fcf",
+    "P07/A_radiation/online_data.py": "72b4779bd5199d0851219196c5155ad6f060e2c3b702861caeb0660fd8a970b7",
+    "P07/A_radiation/online_models.py": "db8ea52fb55b75c75a4185880bf605a35c1a9b34d2071ae969a635b22f54a783"
+  }
+}

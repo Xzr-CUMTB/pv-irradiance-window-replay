@@ -1,0 +1,5 @@
+site,role,method,threshold,duration,hourly_registered,hourly_scorable,missing_or_boundary,days,supports,oracle_opportunities,starts,success,false_start,false_start_rate,captured,missed_opportunity,verify,unavailable,mean_wait_all_min,mean_wait_success_min,total_failed_attempt_proxy_min
+Xianghe,evaluate,lightgbm,0.8,15,4480,4239,241,613,1,1443,1206,1102,104,0.08623548922056384,0.7636867636867637,341,3,3030,22.28072658645907,2.2250453720508165,1560
+Tateno,external_previous,lightgbm,0.8,15,2543,2543,0,365,1,785,634,541,93,0.14668769716088328,0.689171974522293,244,0,1909,23.451042076287848,2.6709796672828094,1395
+Desert_Rock,external_new,lightgbm,0.8,15,392,386,6,56,1,251,226,218,8,0.035398230088495575,0.8685258964143426,33,0,160,14.246113989637307,3.0045871559633026,120
+Penn_State,external_new,lightgbm,0.8,15,392,374,18,55,1,96,65,50,15,0.23076923076923078,0.5208333333333334,46,1,308,25.475935828877006,2.12,225

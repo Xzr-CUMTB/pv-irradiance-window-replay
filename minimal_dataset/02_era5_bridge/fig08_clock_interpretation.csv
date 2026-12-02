@@ -1,0 +1,7 @@
+minute_clock,scope,full_station_hours,n_paired_hours,day_blocks,bias_Wm2,MAE_Wm2,RMSE_Wm2,scheduled_15min_both_pass,scheduled_15min_product_only,scheduled_15min_site_window_only,scheduled_15min_neither,movable_15min_both_pass,movable_15min_product_only,movable_15min_site_window_only,movable_15min_neither
+archive_label_as_minute_start,full_branch,423,423,37,66.32870769421599,205.83648738171496,248.61064165855848,107,80,18,218,133,54,45,191
+fixed_mst_sensitivity,full_branch,437,437,37,57.72377830915656,122.5921724477622,182.35720390947935,113,74,12,238,148,39,30,220
+provider_utc_verified_day,full_branch,14,14,1,99.45851601601166,108.37133633935272,159.60584431580892,4,2,0,8,4,2,1,7
+end_label_sensitivity,full_branch,423,423,37,66.60333337924752,207.50693443189095,250.24705051155703,109,78,18,218,133,54,45,191
+archive_label_as_minute_start,common_utc_hours,423,423,37,66.32870769421599,205.83648738171496,248.61064165855848,107,80,18,218,133,54,45,191
+fixed_mst_sensitivity,common_utc_hours,423,423,37,58.48891043189054,125.43514222195888,185.10427279477602,113,74,12,224,148,39,30,206

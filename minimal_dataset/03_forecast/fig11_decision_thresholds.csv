@@ -1,0 +1,5 @@
+site,model,duration,temperature,threshold,calibration_role,calibration_risk_target
+Xianghe,lightgbm,15,1.0,0.8,Xianghe 2011-2012,0.1
+Tateno,lightgbm,15,1.0,0.8,Xianghe 2011-2012,0.1
+Desert_Rock,lightgbm,15,1.0,0.8,Xianghe 2011-2012,0.1
+Penn_State,lightgbm,15,1.0,0.8,Xianghe 2011-2012,0.1

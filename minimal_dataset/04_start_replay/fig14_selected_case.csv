@@ -1,0 +1,2 @@
+site,role,task_id,issue,decision_utc,wait,first_observed,initial_p,start_p,threshold,min_window_ghi,positive_wait_cases
+Desert_Rock,external_new,Desert_Rock@20221008T1700Z,2022-10-08 17:00:00+00:00,2022-10-08 17:13:00+00:00,13,11,0.0004474742832219113,0.8866077533654967,0.8,605.5,47

@@ -1,0 +1,5 @@
+site,role,delay,candidate_rows,complete_target_rows,scored_candidates,hourly_registered,hourly_scorable,days
+Xianghe,evaluate,0,138880,131892,131780,4480,4239,613
+Tateno,external_previous,0,78833,78833,78833,2543,2543,365
+Desert_Rock,external_new,0,12122,12017,12017,392,386,56
+Penn_State,external_new,0,12152,11696,11636,392,374,55

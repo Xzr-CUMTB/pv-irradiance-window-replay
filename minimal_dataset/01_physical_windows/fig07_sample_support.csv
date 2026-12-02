@@ -1,0 +1,76 @@
+site,support_id,signal,main_panel,threshold,duration,max_start_min,complete,eligible,initial_unavailable,source_role,years
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,550,5,55,423,179,40,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,600,5,55,423,165,35,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,650,5,55,423,154,34,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,550,10,50,423,179,46,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,600,10,50,423,165,40,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,650,10,50,423,154,38,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,550,15,45,423,179,51,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,600,15,45,423,165,45,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,650,15,45,423,154,41,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,550,30,30,423,179,61,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,600,30,30,423,165,52,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,650,30,30,423,154,48,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,550,60,0,423,179,85,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,600,60,0,423,165,76,external_measured_poa_bridge_p07,2021
+PVDAQ System 4,NREL_PVDAQ_4,measured_poa,True,650,60,0,423,154,78,external_measured_poa_bridge_p07,2021
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,550,5,55,5747,1664,250,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,600,5,55,5747,1429,227,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,650,5,55,5747,1208,224,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,550,10,50,5747,1664,303,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,600,10,50,5747,1429,275,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,650,10,50,5747,1208,256,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,550,15,45,5747,1664,340,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,600,15,45,5747,1429,307,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,650,15,45,5747,1208,284,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,550,30,30,5747,1664,433,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,600,30,30,5747,1429,387,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,650,30,30,5747,1208,348,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,550,60,0,5747,1664,644,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,600,60,0,5747,1429,554,mechanism_evaluation,"2013,2014"
+Xianghe,BSRN_XIANGHE_044,scenario_poa_30,True,650,60,0,5747,1208,481,mechanism_evaluation,"2013,2014"
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,550,5,55,4071,1331,293,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,600,5,55,4071,1217,289,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,650,5,55,4071,1066,243,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,550,10,50,4071,1331,363,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,600,10,50,4071,1217,353,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,650,10,50,4071,1066,288,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,550,15,45,4071,1331,397,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,600,15,45,4071,1217,374,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,650,15,45,4071,1066,309,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,550,30,30,4071,1331,490,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,600,30,30,4071,1217,465,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,650,30,30,4071,1066,385,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,550,60,0,4071,1331,627,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,600,60,0,4071,1217,589,external_mechanism,2014
+Tateno,BSRN_TATENO_016,scenario_poa_30,True,650,60,0,4071,1066,526,external_mechanism,2014
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,550,5,55,636,291,29,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,600,5,55,636,257,45,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,650,5,55,636,220,28,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,550,10,50,636,291,31,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,600,10,50,636,257,51,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,650,10,50,636,220,32,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,550,15,45,636,291,33,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,600,15,45,636,257,53,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,650,15,45,636,220,34,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,550,30,30,636,291,41,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,600,30,30,636,257,61,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,650,30,30,636,220,42,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,550,60,0,636,291,82,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,600,60,0,636,257,88,external_mechanism_p07,2022
+Desert Rock,NOAA_SURFRAD_DRA,ghi,True,650,60,0,636,220,59,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,550,5,55,597,129,34,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,600,5,55,597,105,24,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,650,5,55,597,86,25,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,550,10,50,597,129,43,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,600,10,50,597,105,30,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,650,10,50,597,86,29,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,550,15,45,597,129,50,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,600,15,45,597,105,38,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,650,15,45,597,86,38,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,550,30,30,597,129,69,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,600,30,30,597,105,55,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,650,30,30,597,86,50,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,550,60,0,597,129,89,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,600,60,0,597,105,73,external_mechanism_p07,2022
+Penn State,NOAA_SURFRAD_PSU,ghi,True,650,60,0,597,86,59,external_mechanism_p07,2022

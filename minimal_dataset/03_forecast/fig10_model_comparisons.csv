@@ -1,0 +1,17 @@
+site,role,model,reference,duration,delta_brier,n
+Xianghe,evaluate,lightgbm,logistic,15,-0.00867715754972065,131780
+Xianghe,evaluate,lightgbm,flat_gru,15,-0.00949735938731361,131780
+Xianghe,evaluate,lightgbm,survival_gru,15,-0.011552914054262913,131780
+Xianghe,evaluate,lightgbm,frozen_p06_hierarchical_15min_scope,15,-0.004556790398116919,131780
+Tateno,external_previous,lightgbm,logistic,15,-0.007796240095925694,78833
+Tateno,external_previous,lightgbm,flat_gru,15,-0.018053854525585163,78833
+Tateno,external_previous,lightgbm,survival_gru,15,-0.02264208305967591,78833
+Tateno,external_previous,lightgbm,frozen_p06_hierarchical_15min_scope,15,-0.00659784314389991,78833
+Desert_Rock,external_new,lightgbm,logistic,15,-0.012425291897973069,12017
+Desert_Rock,external_new,lightgbm,flat_gru,15,-0.00900607560226287,12017
+Desert_Rock,external_new,lightgbm,survival_gru,15,-0.011355416994899739,12017
+Desert_Rock,external_new,lightgbm,frozen_p06_hierarchical_15min_scope,15,-0.003296087685790714,12017
+Penn_State,external_new,lightgbm,logistic,15,-0.01119274236942967,11636
+Penn_State,external_new,lightgbm,flat_gru,15,-0.01106693104740973,11636
+Penn_State,external_new,lightgbm,survival_gru,15,-0.014709351934928337,11636
+Penn_State,external_new,lightgbm,frozen_p06_hierarchical_15min_scope,15,-0.0057342394006244,11636
